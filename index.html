@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kalaiarasi Subramanian | Portfolio</title>
+<style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+    body{background:#f0f4f8;color:#333;}
+    nav{display:flex;justify-content:space-between;align-items:center;padding:20px 10%;background:#111;color:white;position:fixed;width:100%;top:0;z-index:100;}
+    nav a{color:white;text-decoration:none;margin-left:20px;font-weight:bold;}
+    header{height:100vh;background:#0f172a;color:white;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 20px;}
+    header h1{font-size:48px;margin-bottom:10px;}
+    header h3{font-size:24px;color:#94a3b8;margin-bottom:20px;}
+    header p{max-width:600px;color:#cbd5e1;margin-bottom:30px;}
+    .btn{background:#3b82f6;color:white;padding:12px 25px;border-radius:8px;text-decoration:none;font-weight:bold;}
+    section{padding:100px 10%;}
+    section h2{font-size:32px;color:#111;margin-bottom:20px;position:relative;}
+    section h2::after{content:"";position:absolute;left:0;bottom:-10px;width:50px;height:3px;background:#3b82f6;}
+    .card{background:white;padding:20px;margin:20px 0;border-radius:10px;box-shadow:0 0 10px rgba(0,0,0,0.1);}
+    .skills span{background:#e2e8f0;padding:10px 15px;margin:5px;display:inline-block;border-radius:6px;}
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+    footer{text-align:center;padding:30px;background:#111;color:white;}
+    a:hover{opacity:0.8;}
+    nav a:hover{color:#3b82f6;}
+    @media(max-width:768px){header h1{font-size:36px;} header h3{font-size:20px;}}
+</style>
+</head>
+<body>
+
+<nav>
+    <div><b>Kalaiarasi Portfolio</b></div>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<header>
+    <img src="kalaiarasi_photo.jpg" alt="Kalaiarasi Subramanian" style="width:150px;border-radius:50%;margin-bottom:20px;">
+    <h1>Kalaiarasi Subramanian</h1>
+    <h3>Aspiring Data Scientist</h3>
+    <p>Python | SQL | Data Analysis | Food Technology | Internship Experience in Dairy & Food Labs</p>
+    <a class="btn" href="#projects">View Projects</a>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>A motivated and detail-oriented Food Technology graduate with hands-on internship experience at reputed food processing units such as Aavin and Adyar Ananda Bhavan. Currently transitioning into Data Science, with strong working knowledge of Excel, SQL, and Python. Completed training in Data Science and executed analytical projects including COVID-19 case trend analysis and KPI dashboards. Seeking an entry-level opportunity to leverage data analytics and domain expertise.</p>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+        <span>Python</span>
+        <span>SQL</span>
+        <span>Excel</span>
+        <span>Machine Learning</span>
+        <span>Data Visualization</span>
+        <span>Food Safety & Hygiene</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>COVID-19 Data Analysis Dashboard</h3>
+            <p>Developed interactive dashboard to visualize and analyze COVID-19 case trends across regions with KPI metrics using Excel and SQL.</p>
+        </div>
+        <div class="card">
+            <h3>Reduction of Cyanide in Flaxseed</h3>
+            <p>Studied processing techniques to reduce cyanide levels in flax seeds while maintaining Omega-3 fatty acids.</p>
+        </div>
+        <div class="card">
+            <h3>Pectin Extraction from Pumpkin Waste</h3>
+            <p>Converted pumpkin seed waste into pectin using optimized laboratory extraction methods, supporting sustainable food processing.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: kalaiarasi07004@gmail.com</p>
+    <p>Phone: +91 9900752007</p>
+    <p>Location: Whitefield, Bangalore</p>
+    <p><a href="Kalaiarasi_Resume.pdf" class="btn" target="_blank">Download Resume</a></p>
+</section>
+
+<footer>
+    <p>© 2026 Kalaiarasi Subramanian</p>
+</footer>
+
+</body>
+</html>
